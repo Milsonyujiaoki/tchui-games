@@ -1,0 +1,9 @@
+[submodule "pong-replit"]
+	path = pong-replit
+	url = https://github.com/Milsonyujiaoki/pong-replit.git
+[submodule "00-pong"]
+	path = 00-pong
+	url = https://github.com/Milsonyujiaoki/00-pong.git
+[submodule "01-pong"]
+	path = 01-pong
+	url = https://github.com/Milsonyujiaoki/01-pong.git
